@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Saduni Nimeshika! 👋
 
-<!--
-**saduni-nimeshika/saduni-nimeshika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An Information Technology & Statistics Undergraduate at Sabaragamuwa University of Sri Lanka. I have a passion for web design, development, and creating engaging visual experiences.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me:
+- 🎓 **Education:** Pursuing a BA (Hons) in Information Technology & Statistics.
+- 🎨 **Interests:** Front-end Web Development, UI/UX Design, and 2D Animation,Grphic Desining,Video Editing 
+- 💡 **Current Focus:** Building creative and responsive web applications and refining my design skills.
+- 🎯 **Future Goals:** Aspiring to work as a professional Web Designer / UI/UX Engineer.
+
+---
+
+### 🛠️ Tech Stack & Tools:
+- **Languages:** HTML, CSS, JavaScript, Python,vb.neta,java
+- **Design & Creative:** Figma, Adobe Animate, Photopea, Photoshop,visual studio
+- **Tools & Platforms:** Git, GitHub, VS Code
+
+---
+
+### 🌐 Connect with Me:
+- 💼 **LinkedIn:** [www.linkedin.com/in/saduni-wijewrdhana]
